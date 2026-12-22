@@ -4,7 +4,7 @@ const TMDB_IMG = 'https://image.tmdb.org/t/p/w500'
 const FILTER_KW = '155477%7C190370%7C159551%7C198385%7C10053'
 
 const $config = {
-    username: 'leyanli198625@gmail.com',
+    username: 'leiyanli198625@gmail.com',
     password: 'yu198625',
 }
 
